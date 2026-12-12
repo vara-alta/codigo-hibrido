@@ -1,0 +1,11 @@
+# dependencies
+/node_modules
+
+# Next.js
+/.next/
+/out/
+
+# production
+/build/
+/pnpm-lock.yaml
+/next-env.d.ts

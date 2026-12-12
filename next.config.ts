@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
+        // as: "*.css", deprecated in Tailwind CSS v4.3.5 because because it breaks CSS modules
       },
     },
   },
